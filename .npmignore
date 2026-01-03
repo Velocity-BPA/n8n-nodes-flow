@@ -1,0 +1,31 @@
+# Source files
+*.ts
+!*.d.ts
+tsconfig.json
+
+# Config files
+.eslintrc.js
+.prettierrc
+.editorconfig
+.gitignore
+gulpfile.js
+jest.config.js
+
+# Development files
+test/
+scripts/
+coverage/
+.github/
+.vscode/
+.idea/
+
+# Documentation (keep README)
+CONTRIBUTING.md
+CHANGELOG.md
+
+# Other
+*.log
+.DS_Store
+Thumbs.db
+.env*
+*.map
